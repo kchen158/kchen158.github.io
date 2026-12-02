@@ -35,6 +35,7 @@ Shourya Bose, **Kejun Chen**, Yu Zhang
 **Physics-informed gradient estimation for accelerating deep learning-based AC-OPF**  
 **Kejun Chen**, Shourya Bose, Yu Zhang  
 *IEEE Transactions on Industrial Informatics*, 21(6), 4649–4660  
+[Code](https://github.com/kchen158/Physics-guided-AC-OPF-Fast-Semi-Supervised-Learning)
 
 **Continual Adversarial Reinforcement Learning (CARL) of False Data Injection detection: forgetting and explainability**  
 Pooja Aslami, **Kejun Chen**, Timothy M Hansen, Malik Hassanaly  
@@ -60,6 +61,7 @@ Abhijeet Sahu, Truc Nguyen, **Kejun Chen**, Xiangyu Zhang, Malik Hassanaly
 **Physics-guided residual learning for probabilistic power flow analysis**  
 **Kejun Chen**, Yu Zhang  
 *IEEE Access*, 11, 90309–90321  
+[Code](https://github.com/kchen158/ResNet_power_flow)
 
 **On LinDistFlow model congestion pricing: Bounding the changes in power tariffs**  
 Shourya Bose, **Kejun Chen**, Yu Zhang  
@@ -73,12 +75,4 @@ Shourya Bose, **Kejun Chen**, Yu Zhang
 
 **Variation-cognizant probabilistic power flow analysis via multi-task learning**  
 **Kejun Chen**, Yu Zhang  
-*2022 IEEE Power & Energy Society Innovative Smart Grid Technologies Conference (ISGT)*, 1–5  
-
-## Year not specified
-
-**A differentiable control co-design framework for industrial process optimization**  
-Dylan Wald, Ryan King, **Kejun Chen**, Devon Sigler  
-*Available at SSRN 7277594*  
-[Paper](https://ssrn.com/abstract=7277594)
-
+*2022 IEEE Power & Energy Society Innovative Smart Grid Technologies Conference (ISGT)*, 1–5
