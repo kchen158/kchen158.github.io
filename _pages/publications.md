@@ -17,10 +17,7 @@ For a complete publication list, see my [Google Scholar profile](https://scholar
 **Discovering the most severe k-point failure based on Reinforcement Learning**  
 **Kejun Chen**, Abhijeet Sahu, Truc Nguyen, Malik Hassanaly  
 *2026 IEEE Green Technologies Conference (GreenTech)*, 435–440  
-
-**Cycle-resolved dynamic modeling of atmospheric CO2 separation systems under time-varying ambient and electricity conditions**  
-Keju An, Dylan Wald, **Kejun Chen**, Ryan King  
-*Frontiers in Environmental Engineering*, 5, 1881554  
+[Paper](https://research-hub.nlr.gov/en/publications/discovering-the-most-severe-k-point-failure-based-on-reinforcemen/)
 
 ## 2025
 
@@ -31,6 +28,7 @@ Shourya Bose, **Kejun Chen**, Yu Zhang
 **Physics-informed gradient estimation for accelerating deep learning-based AC-OPF**  
 **Kejun Chen**, Shourya Bose, Yu Zhang  
 *IEEE Transactions on Industrial Informatics*, 21(6), 4649–4660  
+[Paper](https://arxiv.org/pdf/2502.16373)
 [Code](https://github.com/kchen158/Physics-guided-AC-OPF-Fast-Semi-Supervised-Learning)
 
 **Continual Adversarial Reinforcement Learning (CARL) of False Data Injection detection: forgetting and explainability**  
@@ -52,7 +50,8 @@ Abhijeet Sahu, Truc Nguyen, **Kejun Chen**, Xiangyu Zhang, Malik Hassanaly
 
 **Physics-guided residual learning for probabilistic power flow analysis**  
 **Kejun Chen**, Yu Zhang  
-*IEEE Access*, 11, 90309–90321  
+*IEEE Access*, 11, 90309–90321 
+[Paper](https://arxiv.org/pdf/2301.12062)
 [Code](https://github.com/kchen158/ResNet_power_flow)
 
 **On LinDistFlow model congestion pricing: Bounding the changes in power tariffs**  
@@ -64,7 +63,9 @@ Shourya Bose, **Kejun Chen**, Yu Zhang
 **Unsupervised deep learning for AC optimal power flow via Lagrangian duality**  
 **Kejun Chen**, Shourya Bose, Yu Zhang  
 *GLOBECOM 2022 – 2022 IEEE Global Communications Conference*, 5305–5310  
+[Paper](https://arxiv.org/pdf/2212.03977)
 
 **Variation-cognizant probabilistic power flow analysis via multi-task learning**  
 **Kejun Chen**, Yu Zhang  
 *2022 IEEE Power & Energy Society Innovative Smart Grid Technologies Conference (ISGT)*, 1–5
+[Paper](https://arxiv.org/html/2205.00598v1)
