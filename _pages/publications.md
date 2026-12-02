@@ -22,10 +22,6 @@ For a complete publication list, see my [Google Scholar profile](https://scholar
 Keju An, Dylan Wald, **Kejun Chen**, Ryan King  
 *Frontiers in Environmental Engineering*, 5, 1881554  
 
-**Optimization Layers for Pyomo [SWR-25-132]**  
-**Kejun Chen**, Bernard Knueven  
-*US Department of Energy (DOE) Software*, 251  
-
 ## 2025
 
 **Presolving convexified optimal power flow with mixtures of gradient experts**  
@@ -40,10 +36,6 @@ Shourya Bose, **Kejun Chen**, Yu Zhang
 **Continual Adversarial Reinforcement Learning (CARL) of False Data Injection detection: forgetting and explainability**  
 Pooja Aslami, **Kejun Chen**, Timothy M Hansen, Malik Hassanaly  
 *2025 IEEE Kiel PowerTech*, 1–6  
-
-**Power Flow Analysis and Optimal Power Flow with Physics-Informed Deep Learning**  
-**Kejun Chen**  
-*Ph.D. dissertation, University of California, Santa Cruz*  
 
 ## 2024
 
