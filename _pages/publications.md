@@ -28,15 +28,7 @@ Shourya Bose, **Kejun Chen**, Yu Zhang
 [Paper](https://arxiv.org/pdf/2502.16373)
 [Code](https://github.com/kchen158/Physics-Informed-Gradient-Estimation-for-Accelerating-Deep-Learning-based-AC-OPF)
 
-**Continual Adversarial Reinforcement Learning (CARL) of False Data Injection detection: forgetting and explainability**  
-Pooja Aslami, **Kejun Chen**, Timothy M Hansen, Malik Hassanaly  
-*2025 IEEE Kiel PowerTech*, 1–6  
-
 ## 2024
-
-**Detection of false data injection attacks (FDIA) on power dynamical systems with a state prediction method**  
-Abhijeet Sahu, Truc Nguyen, **Kejun Chen**, Xiangyu Zhang, Malik Hassanaly  
-*IEEE Access*, 13, 12411–12426  
 
 **Adversarial multi-agent reinforcement learning for proactive false data injection detection**  
 **Kejun Chen**, Truc Nguyen, Abhijeet Sahu, Malik Hassanaly  
@@ -50,10 +42,6 @@ Abhijeet Sahu, Truc Nguyen, **Kejun Chen**, Xiangyu Zhang, Malik Hassanaly
 *IEEE Access*, 11, 90309–90321 
 [Paper](https://arxiv.org/pdf/2301.12062)
 [Code](https://github.com/kchen158/ResNet_power_flow)
-
-**On LinDistFlow model congestion pricing: Bounding the changes in power tariffs**  
-Shourya Bose, **Kejun Chen**, Yu Zhang  
-*2023 IEEE 32nd International Symposium on Industrial Electronics (ISIE)*, 1–6  
 
 ## 2022
 
