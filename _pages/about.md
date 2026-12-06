@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Kejun Chen received her Ph.D. in Electrical and Computer Engineering from the University of California, Santa Cruz, in 2025. She is currently a researcher at the National Laboratory of the Rockies (NLR).
+Kejun Chen received her Ph.D. in Electrical and Computer Engineering from the University of California, Santa Cruz, in 2025. She is currently a researcher at the NLR.
 
 ## Research Interests
 
