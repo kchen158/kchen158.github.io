@@ -49,6 +49,7 @@ Shourya Bose, **Kejun Chen**, Yu Zhang
 **Kejun Chen**, Shourya Bose, Yu Zhang  
 *GLOBECOM 2022 – 2022 IEEE Global Communications Conference*, 5305–5310  
 [Paper](https://arxiv.org/pdf/2212.03977)
+[Code](https://github.com/kchen158/AC-optimal-power-flow-via-DNN-Lagrangian-duality)
 
 **Variation-cognizant probabilistic power flow analysis via multi-task learning**  
 **Kejun Chen**, Yu Zhang  
