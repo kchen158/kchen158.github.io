@@ -29,7 +29,7 @@ Shourya Bose, **Kejun Chen**, Yu Zhang
 **Kejun Chen**, Shourya Bose, Yu Zhang  
 *IEEE Transactions on Industrial Informatics*, 21(6), 4649–4660  
 [Paper](https://arxiv.org/pdf/2502.16373)
-[Code](https://github.com/kchen158/Physics-guided-AC-OPF-Fast-Semi-Supervised-Learning)
+[Code](https://github.com/kchen158/Physics-Informed-Gradient-Estimation-for-Accelerating-Deep-Learning-based-AC-OPF)
 
 **Continual Adversarial Reinforcement Learning (CARL) of False Data Injection detection: forgetting and explainability**  
 Pooja Aslami, **Kejun Chen**, Timothy M Hansen, Malik Hassanaly  
