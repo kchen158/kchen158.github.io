@@ -11,4 +11,4 @@ Kejun Chen received her Ph.D. in Electrical and Computer Engineering from the Un
 
 ## Research Interests
 
-My research focuses on developing deep learning and reinforcement learning methods for power system optimization and control to enhance grid reliability.
+My research focuses on developing deep learning and reinforcement learning methods for power system optimization and control to enhance grid reliability. 
