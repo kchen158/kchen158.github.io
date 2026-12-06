@@ -4,9 +4,6 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
-
-For a complete publication list, see my [Google Scholar profile](https://scholar.google.com/citations?user=jSGJz5UAAAAJ&hl=en).
-
 ## 2026
 
 **A hard-constrained NN learning framework for rapidly restoring AC-OPF from DC-OPF**  
